@@ -1,0 +1,502 @@
+[
+  {
+    "term_en": "Mechatronics",
+    "term_fr": "Mécatronique",
+    "context": "I led a comprehensive mechatronics engineering project combining mechanics electronics control and embedded software"
+  },
+  {
+    "term_en": "Control system",
+    "term_fr": "Système de contrôle",
+    "context": "I designed and implemented a complete control system ensuring stable accurate motor operation"
+  },
+  {
+    "term_en": "PID controller",
+    "term_fr": "Correcteur PID",
+    "context": "I performed detailed PID controller tuning to optimize speed regulation stability and dynamic response"
+  },
+  {
+    "term_en": "Closed-loop control",
+    "term_fr": "Boucle fermée",
+    "context": "I implemented a closed loop control architecture to significantly improve system precision robustness"
+  },
+  {
+    "term_en": "Open-loop control",
+    "term_fr": "Boucle ouverte",
+    "context": "I analyzed global system behavior by comparing open loop strategies with closed loop solutions"
+  },
+  {
+    "term_en": "Dynamic system",
+    "term_fr": "Système dynamique",
+    "context": "I conducted an in depth analysis of a dynamic mechanical system under real conditions"
+  },
+  {
+    "term_en": "System modeling",
+    "term_fr": "Modélisation système",
+    "context": "I developed accurate system modeling using physical laws mathematical equations and experiments"
+  },
+  {
+    "term_en": "Transfer function",
+    "term_fr": "Fonction de transfert",
+    "context": "I derived the complete system transfer function to support control and stability analysis"
+  },
+  {
+    "term_en": "Stability",
+    "term_fr": "Stabilité",
+    "context": "I performed rigorous stability analysis using theoretical methods simulations and experimental validation"
+  },
+  {
+    "term_en": "Feedback",
+    "term_fr": "Rétroaction",
+    "context": "I integrated sensor feedback signals to continuously adjust control actions during system operation"
+  },
+  {
+    "term_en": "Embedded system",
+    "term_fr": "Système embarqué",
+    "context": "I developed a complete embedded system based on ESP32 for real time control"
+  },
+  {
+    "term_en": "Microcontroller",
+    "term_fr": "Microcontrôleur",
+    "context": "I programmed a microcontroller in C to manage sensors actuators timers and communication"
+  },
+  {
+    "term_en": "Firmware",
+    "term_fr": "Micrologiciel",
+    "context": "I designed and maintained robust firmware ensuring reliable long term embedded system operation"
+  },
+  {
+    "term_en": "Real-time system",
+    "term_fr": "Système temps réel",
+    "context": "I implemented a real time system capable of meeting strict timing constraints"
+  },
+  {
+    "term_en": "Sampling",
+    "term_fr": "Échantillonnage",
+    "context": "I configured appropriate sampling strategies to acquire accurate reliable sensor measurements"
+  },
+  {
+    "term_en": "Sensor",
+    "term_fr": "Capteur",
+    "context": "I integrated multiple sensors to collect physical data for monitoring control and safety"
+  },
+  {
+    "term_en": "Actuator",
+    "term_fr": "Actionneur",
+    "context": "I controlled electrical actuators to convert control signals into precise mechanical motion"
+  },
+  {
+    "term_en": "IMU",
+    "term_fr": "Centrale inertielle",
+    "context": "I used an IMU to estimate orientation velocity and motion using sensor fusion"
+  },
+  {
+    "term_en": "Accelerometer",
+    "term_fr": "Accéléromètre",
+    "context": "I processed accelerometer data to detect motion vibration inclination and abnormal behaviors"
+  },
+  {
+    "term_en": "Gyroscope",
+    "term_fr": "Gyroscope",
+    "context": "I utilized gyroscope measurements to compute angular velocity orientation and rotational dynamics"
+  },
+  {
+    "term_en": "Motor control",
+    "term_fr": "Commande moteur",
+    "context": "I implemented advanced motor control algorithms using PID regulation and feedback"
+  },
+  {
+    "term_en": "DC motor",
+    "term_fr": "Moteur à courant continu",
+    "context": "I characterized DC motor behavior through experimental testing identification and modeling"
+  },
+  {
+    "term_en": "Encoder",
+    "term_fr": "Codeur",
+    "context": "I used an encoder to provide accurate position and speed feedback to controllers"
+  },
+  {
+    "term_en": "Current measurement",
+    "term_fr": "Mesure de courant",
+    "context": "I performed current measurement to estimate force detect overload and protect hardware"
+  },
+  {
+    "term_en": "Force control",
+    "term_fr": "Commande en force",
+    "context": "I implemented force control by regulating motor current within a closed loop"
+  },
+  {
+    "term_en": "Position control",
+    "term_fr": "Commande en position",
+    "context": "I designed a position control loop enabling precise stable mechanical movements"
+  },
+  {
+    "term_en": "Speed control",
+    "term_fr": "Commande en vitesse",
+    "context": "I optimized speed control parameters to ensure fast response and minimal overshoot"
+  },
+  {
+    "term_en": "Signal processing",
+    "term_fr": "Traitement du signal",
+    "context": "I applied digital signal processing techniques using MATLAB to analyze experimental data"
+  },
+  {
+    "term_en": "Filtering",
+    "term_fr": "Filtrage",
+    "context": "I designed digital and analog filters to reduce noise and measurement disturbances"
+  },
+  {
+    "term_en": "Noise",
+    "term_fr": "Bruit",
+    "context": "I implemented noise reduction techniques to improve signal quality and control accuracy"
+  },
+  {
+    "term_en": "Experimental testing",
+    "term_fr": "Essais expérimentaux",
+    "context": "I conducted extensive experimental testing on prototypes to validate system behavior"
+  },
+  {
+    "term_en": "Validation",
+    "term_fr": "Validation",
+    "context": "I validated overall system performance through structured experiments measurements and analysis"
+  },
+  {
+    "term_en": "Prototype",
+    "term_fr": "Prototype",
+    "context": "I developed a functional prototype demonstrating technical feasibility and system integration"
+  },
+  {
+    "term_en": "Mechanical design",
+    "term_fr": "Conception mécanique",
+    "context": "I performed mechanical design using SolidWorks for custom parts and assemblies"
+  },
+  {
+    "term_en": "CAD",
+    "term_fr": "CAO",
+    "context": "I created detailed CAD models of mechanical components ready for manufacturing"
+  },
+  {
+    "term_en": "PCB design",
+    "term_fr": "Conception de PCB",
+    "context": "I designed custom printed circuit boards including placement routing and verification"
+  },
+  {
+    "term_en": "Schematic",
+    "term_fr": "Schéma électronique",
+    "context": "I produced detailed electrical schematics supporting manufacturing testing and documentation"
+  },
+  {
+    "term_en": "Simulation",
+    "term_fr": "Simulation",
+    "context": "I performed system simulations to predict dynamic performance before implementation"
+  },
+  {
+    "term_en": "MATLAB",
+    "term_fr": "MATLAB",
+    "context": "I used MATLAB extensively for data analysis system modeling and control validation"
+  },
+  {
+    "term_en": "Simulink",
+    "term_fr": "Simulink",
+    "context": "I developed advanced control simulations in Simulink to validate regulation strategies"
+  },
+  {
+    "term_en": "Algorithm",
+    "term_fr": "Algorithme",
+    "context": "I implemented optimized control algorithms on embedded hardware with limited resources"
+  },
+  {
+    "term_en": "C programming",
+    "term_fr": "Programmation C",
+    "context": "I applied structured C programming practices for reliable embedded system development"
+  },
+  {
+    "term_en": "Embedded C",
+    "term_fr": "C embarqué",
+    "context": "I developed embedded C code optimized for real time execution and constraints"
+  },
+  {
+    "term_en": "Threshold",
+    "term_fr": "Seuil",
+    "context": "I adjusted detection thresholds to ensure reliable sensor triggering under varying conditions"
+  },
+  {
+    "term_en": "Calibration",
+    "term_fr": "Étalonnage",
+    "context": "I performed sensor calibration procedures to significantly improve measurement accuracy"
+  },
+  {
+    "term_en": "Data acquisition",
+    "term_fr": "Acquisition de données",
+    "context": "I implemented data acquisition systems to continuously collect sensor measurements"
+  },
+  {
+    "term_en": "Test bench",
+    "term_fr": "Banc d’essai",
+    "context": "I conducted experiments on a dedicated test bench with controlled conditions"
+  },
+  {
+    "term_en": "Automation",
+    "term_fr": "Automatisation",
+    "context": "I automated system behavior to reduce manual intervention and improve efficiency"
+  },
+  {
+    "term_en": "Autonomous system",
+    "term_fr": "Système autonome",
+    "context": "I developed an autonomous system capable of operating independently in complex environments"
+  },
+  {
+    "term_en": "Trajectory tracking",
+    "term_fr": "Suivi de trajectoire",
+    "context": "I implemented trajectory tracking algorithms using sensor feedback and control laws"
+  },
+  {
+    "term_en": "Line-following",
+    "term_fr": "Suivi de ligne",
+    "context": "I designed a line following robotic system using optical sensors and embedded control"
+  },
+  {
+    "term_en": "Electrical engineering",
+    "term_fr": "Génie électrique",
+    "context": "I applied strong electrical engineering fundamentals to design reliable technical systems"
+  },
+  {
+    "term_en": "Industrial computing",
+    "term_fr": "Informatique industrielle",
+    "context": "I applied industrial computing concepts for automation real time control and supervision"
+  },
+  {
+    "term_en": "Power electronics",
+    "term_fr": "Électronique de puissance",
+    "context": "I applied power electronics principles for motor drive and energy conversion"
+  },
+  {
+    "term_en": "Energy efficiency",
+    "term_fr": "Efficacité énergétique",
+    "context": "I considered energy efficiency during system design optimization and component selection"
+  },
+  {
+    "term_en": "Requirements",
+    "term_fr": "Exigences",
+    "context": "I ensured full compliance with all project technical requirements and constraints"
+  },
+  {
+    "term_en": "Specifications",
+    "term_fr": "Spécifications",
+    "context": "I defined detailed technical specifications at project initiation to guide development"
+  },
+  {
+    "term_en": "Project management",
+    "term_fr": "Gestion de projet",
+    "context": "I managed technical projects while respecting deadlines resources and constraints"
+  },
+  {
+    "term_en": "Teamwork",
+    "term_fr": "Travail en équipe",
+    "context": "I collaborated effectively within multidisciplinary engineering teams on technical projects"
+  },
+  {
+    "term_en": "Technical documentation",
+    "term_fr": "Documentation technique",
+    "context": "I wrote clear structured technical documentation for development testing and maintenance"
+  },
+  {
+    "term_en": "System integration",
+    "term_fr": "Intégration système",
+    "context": "I integrated hardware software and communication components into a coherent system"
+  },
+  {
+    "term_en": "Debugging",
+    "term_fr": "Débogage",
+    "context": "I performed systematic debugging of embedded systems using structured diagnostic methods"
+  },
+  {
+    "term_en": "Troubleshooting",
+    "term_fr": "Dépannage",
+    "context": "I diagnosed and resolved complex hardware and software issues during development"
+  },
+  {
+    "term_en": "Optimization",
+    "term_fr": "Optimisation",
+    "context": "I optimized control parameters to improve overall system dynamic performance"
+  },
+  {
+    "term_en": "Performance",
+    "term_fr": "Performance",
+    "context": "I evaluated system performance using quantitative metrics experiments and simulations"
+  },
+  {
+    "term_en": "Accuracy",
+    "term_fr": "Précision",
+    "context": "I improved system accuracy through calibration modeling and controller tuning"
+  },
+  {
+    "term_en": "Robustness",
+    "term_fr": "Robustesse",
+    "context": "I designed robust control solutions resistant to disturbances and parameter variations"
+  },
+  {
+    "term_en": "Safety",
+    "term_fr": "Sécurité",
+    "context": "I integrated safety considerations throughout the entire engineering design process"
+  },
+  {
+    "term_en": "Experimental setup",
+    "term_fr": "Montage expérimental",
+    "context": "I designed experimental setups allowing repeatable reliable and accurate testing"
+  },
+  {
+    "term_en": "Innovation",
+    "term_fr": "Innovation",
+    "context": "I proposed innovative engineering solutions to overcome complex technical challenges"
+  },
+  {
+    "term_en": "Engineering internship",
+    "term_fr": "Stage ingénieur",
+    "context": "I am actively seeking an engineering internship in embedded systems and control"
+  },
+  {
+    "term_en": "State-space model",
+    "term_fr": "Modèle d’état",
+    "context": "I used state space models for advanced system analysis control and simulation"
+  },
+  {
+    "term_en": "Controller tuning",
+    "term_fr": "Réglage du correcteur",
+    "context": "I performed controller tuning to improve stability transient response and robustness"
+  },
+  {
+    "term_en": "Gain",
+    "term_fr": "Gain",
+    "context": "I adjusted control gain to balance system speed stability and noise sensitivity"
+  },
+  {
+    "term_en": "Bandwidth",
+    "term_fr": "Bande passante",
+    "context": "I analyzed control system bandwidth to ensure sufficient dynamic responsiveness"
+  },
+  {
+    "term_en": "Overshoot",
+    "term_fr": "Dépassement",
+    "context": "I reduced overshoot in step response through careful controller parameter adjustment"
+  },
+  {
+    "term_en": "Rise time",
+    "term_fr": "Temps de montée",
+    "context": "I measured rise time to evaluate dynamic performance during experimental testing"
+  },
+  {
+    "term_en": "Settling time",
+    "term_fr": "Temps de réponse",
+    "context": "I optimized settling time to meet strict performance and stability specifications"
+  },
+  {
+    "term_en": "Step response",
+    "term_fr": "Réponse indicielle",
+    "context": "I analyzed step response to assess control quality stability and transient behavior"
+  },
+  {
+    "term_en": "Frequency response",
+    "term_fr": "Réponse fréquentielle",
+    "context": "I studied frequency response using analytical numerical and simulation based tools"
+  },
+  {
+    "term_en": "Bode plot",
+    "term_fr": "Diagramme de Bode",
+    "context": "I used Bode plots to evaluate stability margins gain and phase behavior"
+  },
+  {
+    "term_en": "Discrete-time system",
+    "term_fr": "Système discret",
+    "context": "I implemented discrete time control algorithms on microcontroller based systems"
+  },
+  {
+    "term_en": "ADC",
+    "term_fr": "Convertisseur analogique-numérique",
+    "context": "I used ADC modules to acquire accurate analog sensor signals"
+  },
+  {
+    "term_en": "DAC",
+    "term_fr": "Convertisseur numérique-analogique",
+    "context": "I used DAC outputs to generate precise analog control signals"
+  },
+  {
+    "term_en": "PWM",
+    "term_fr": "Modulation de largeur d’impulsion",
+    "context": "I generated PWM signals to control motor speed torque and power"
+  },
+  {
+    "term_en": "Voltage regulation",
+    "term_fr": "Régulation de tension",
+    "context": "I designed voltage regulation circuits ensuring stable and reliable power delivery"
+  },
+  {
+    "term_en": "Power supply",
+    "term_fr": "Alimentation",
+    "context": "I designed reliable power supply systems adapted to embedded electronic constraints"
+  },
+  {
+    "term_en": "Embedded debugging",
+    "term_fr": "Débogage embarqué",
+    "context": "I performed embedded debugging using serial interfaces logs and diagnostic tools"
+  },
+  {
+    "term_en": "Serial communication",
+    "term_fr": "Communication série",
+    "context": "I implemented serial communication protocols for reliable data exchange"
+  },
+  {
+    "term_en": "I2C",
+    "term_fr": "Bus I2C",
+    "context": "I configured I2C communication with multiple sensors and peripheral devices"
+  },
+  {
+    "term_en": "SPI",
+    "term_fr": "Bus SPI",
+    "context": "I implemented SPI communication for high speed data transfer with peripherals"
+  },
+  {
+    "term_en": "UART",
+    "term_fr": "UART",
+    "context": "I used UART communication for debugging monitoring and embedded data logging"
+  },
+  {
+    "term_en": "Hardware-in-the-loop",
+    "term_fr": "Boucle matérielle",
+    "context": "I performed hardware in the loop testing to validate control algorithms"
+  },
+  {
+    "term_en": "Control law",
+    "term_fr": "Loi de commande",
+    "context": "I implemented control laws derived from system modeling and performance requirements"
+  },
+  {
+    "term_en": "System constraints",
+    "term_fr": "Contraintes système",
+    "context": "I designed solutions while respecting electrical mechanical and computational constraints"
+  },
+  {
+    "term_en": "Reliability",
+    "term_fr": "Fiabilité",
+    "context": "I considered reliability throughout system design testing and validation phases"
+  },
+  {
+    "term_en": "Maintainability",
+    "term_fr": "Maintenabilité",
+    "context": "I designed systems ensuring ease of maintenance scalability and future upgrades"
+  },
+  {
+    "term_en": "Industrial standards",
+    "term_fr": "Normes industrielles",
+    "context": "I ensured compliance with industrial standards and engineering best practices"
+  },
+  {
+    "term_en": "Risk analysis",
+    "term_fr": "Analyse de risques",
+    "context": "I performed detailed risk analysis during design phase to anticipate failures"
+  },
+  {
+    "term_en": "Technical review",
+    "term_fr": "Revue technique",
+    "context": "I actively participated in technical review meetings with multidisciplinary engineering teams"
+  }
+]

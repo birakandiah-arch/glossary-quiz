@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Glossary Quiz Pro</title>
+  <meta name="description" content="Jeu de quiz pro basé sur ton Glossary (QCM + Saisie libre)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script defer src="./assets/app.js"></script>
+</head>
+<body>
+  <div class="bg"></div>
+  <header class="topbar">
+    <div class="brand" role="banner" aria-label="Glossary Quiz Pro">
+      <div class="logo" aria-hidden="true">GQ</div>
+      <div class="brandText">
+        <div class="title">Glossary Quiz Pro</div>
+        <div class="subtitle">Contexte → mot manquant (QCM ou Saisie libre)</div>
+      </div>
+    </div>
+    <button id="btnSettings" class="iconBtn" aria-label="Ouvrir les paramètres" title="Paramètres">
+      <span aria-hidden="true">⚙️</span>
+    </button>
+  </header>
+
+  <main id="app" class="app" aria-live="polite"></main>
+
+  <!-- Settings modal -->
+  <div id="settingsOverlay" class="overlay hidden" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+    <div class="modal">
+      <div class="modalHeader">
+        <h2 id="settingsTitle">Paramètres</h2>
+        <button id="btnCloseSettings" class="iconBtn" aria-label="Fermer" title="Fermer">✕</button>
+      </div>
+
+      <div class="modalBody">
+        <div class="field">
+          <label for="numQuestions">Nombre de questions</label>
+          <select id="numQuestions">
+            <option value="10">10</option>
+            <option value="12" selected>12</option>
+            <option value="20">20</option>
+            <option value="30">30</option>
+            <option value="100">Tout (100)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="switchRow">
+            <input id="acceptFR" type="checkbox" checked />
+            <span>En mode saisie : accepter aussi la traduction FR</span>
+          </label>
+        </div>
+
+        <div class="field">
+          <label class="switchRow">
+            <input id="showHints" type="checkbox" checked />
+            <span>Afficher la traduction (indice) après validation</span>
+          </label>
+        </div>
+
+        <div class="field">
+          <label class="switchRow">
+            <input id="soundFX" type="checkbox" checked />
+            <span>Effets sonores</span>
+          </label>
+        </div>
+
+        <div class="field">
+          <label class="switchRow">
+            <input id="hardMode" type="checkbox" />
+            <span>Mode difficile (pas d’indice avant réponse)</span>
+          </label>
+        </div>
+
+        <p class="note">
+          Astuce : sur GitHub Pages, tout fonctionne en site statique (aucun serveur).
+        </p>
+      </div>
+
+      <div class="modalFooter">
+        <button id="btnSaveSettings" class="btn primary">Enregistrer</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <span>⚡️ Généré depuis ton fichier Glossary.xlsx</span>
+    <span class="dot">•</span>
+    <span>Mode clavier : 1–4 pour QCM, Entrée pour valider</span>
+  </footer>
+</body>
+</html>
